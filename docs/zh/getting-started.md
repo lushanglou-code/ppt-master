@@ -172,7 +172,7 @@ PPT Master 最初是纯对话设计;可视化编辑是在很多用户提出后�
 
 ## 使用复刻音色
 
-用 ElevenLabs / MiniMax / Qwen / CosyVoice 复刻你自己的声音(或在授权前提下复刻演讲者的声音),让整份 deck 用 *你的声音* 念出来。在 provider 控制台复刻一次,把得到的 `voice_id` 传进来,PPT Master 就会用这个音色逐页朗读备注并嵌回 PPTX。
+用 ElevenLabs / MiniMax / Qwen / CosyVoice / OpenAI(录音复刻,需符合资格的账号)复刻你自己的声音(或在授权前提下复刻演讲者的声音),让整份 deck 用 *你的声音* 念出来。在 provider 控制台复刻一次,把得到的 `voice_id` 传进来,PPT Master 就会用这个音色逐页朗读备注并嵌回 PPTX。
 
 完整说明 → [使用复刻音色](./audio-narration.md#使用复刻音色)
 
@@ -185,7 +185,7 @@ PPT Master 最初是纯对话设计;可视化编辑是在很多用户提出后�
 | 情况 | 先试这个 |
 |---|---|
 | AI 跑偏或漏了步骤 | 让它重新读 `skills/ppt-master/SKILL.md`、`skills/ppt-master/workflows/routing.md` 和已选路线的权威文档。 |
-| 视觉质量不理想 | 换成大上下文 Claude 模型 + `gpt-image-2.5-sunburst`——harness 决定下限,模型决定上限。 |
+| 视觉质量不理想 | 换成大上下文 Kimi K3.1 或 Gemini 模型 + `gpt-image-2.6-sunburst` / `gemini-nano-banana-2.1`——harness 决定下限,模型决定上限。 |
 | 文字溢出或元素重叠 | 重跑那一页,或用实时预览修;详见 [FAQ](./faq.md)。 |
 | 没有生图 API key | Agent host 提供原生生图时直接使用,否则零配置网络图片搜索仍可用;见 [FAQ](./faq.md)。 |
 | 动画或部分效果在别的软件里不对 | Microsoft PowerPoint 是动效行为的主要验证目标。Keynote / WPS / LibreOffice 可以打开 `.pptx`，但可能重新映射或省略个别效果或 Start 语义；动效关键交付应在 PowerPoint 中验证。 |

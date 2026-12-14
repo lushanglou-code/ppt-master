@@ -189,3 +189,7 @@ projects/*
 skills/ppt-master/templates/brands/*/exports/
 skills/ppt-master/templates/decks/*/exports/
 skills/ppt-master/templates/layouts/*/exports/
+
+# Local raw template imports and ad-hoc scripts (skill-ready templates live under skills/ppt-master/templates/)
+mytemplate/
+custom_scripts/
